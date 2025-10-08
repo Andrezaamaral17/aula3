@@ -1,0 +1,31 @@
+.div1{
+    background-color:aqua;
+    width: 400px;
+    height: 200px;
+    float: left;
+}
+.div2{
+    background-color:blue;
+    width: 400px;
+    height: 200px;
+    float: left;}
+.div3{
+    background-color:rgb(193, 4, 4);
+    width: 400px;
+    height: 200px;
+    float: left;
+}
+.div4{
+    background-color:yellow;
+    width: 600px;
+    height: 200px;
+    float: left;
+    clear: left;
+}
+.div5{
+    background-color:purple;
+    width: 600px;
+    height: 200px;
+    float: left;
+    clear:right
+}r
